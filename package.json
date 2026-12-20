@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Chrome/Edge MV3 extension that deletes dead-link bookmarks only after two deliberate clicks.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "test": "node --test"
   }
