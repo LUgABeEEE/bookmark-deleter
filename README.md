@@ -72,8 +72,8 @@ match as a badge count — **it never deletes anything on its own**. Deleting ta
 deliberate clicks on the toolbar icon: the first arms it (badge turns red `OK?`), the
 second performs the deletion. The only permission requested is `bookmarks`; the
 extension makes no network requests and has no content scripts. Matching is exact URL
-equality, so one entry cannot wipe out a whole domain. MIT licensed.
+equality, so one entry cannot wipe out a whole domain. MITNC-1.0 licensed.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).
