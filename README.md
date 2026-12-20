@@ -1,5 +1,7 @@
 # Bookmark Deleter
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 <img src="icons/icon128.png" width="72" align="right" alt="Bookmark Deleter icon">
 
 一个 MV3 浏览器扩展（Chrome / Edge）：拿一份死链清单去比对书签，**只标记、不自动删**；
